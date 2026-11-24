@@ -10,22 +10,27 @@ This repository contains the real-time computer vision and camouflage detection 
 ```text
 miniproject aiml/
 │
-├── pipeline.py          # End-to-end vision pipeline runner with CLI, telemetry, and hardware logging
-├── preprocess.py        # Centralized preprocessing (320x240 resize + CLAHE on LAB L-channel)
-├── stream.py            # FrameSource abstraction (Webcam, ESP32-CAM stream, video, folder)
+├── config.py            # Central configuration hub (SOURCE, MODEL, RESIZE, USE_CLAHE, EVERY_N)
+├── pipeline.py          # Unified end-to-end vision runner with CLI, telemetry, and logging
+├── preprocess.py        # Centralized preprocessing (320x240 resize + optional CLAHE on LAB L-channel)
+├── stream.py            # FrameSource abstraction with 3-retry reconnect and FPS telemetry
 ├── heatmap.py           # Single-pass explainability heatmap overlay (COLORMAP_JET) & predict_with_prob()
-├── predict_yolo.py      # Plan B YOLOv8n person tracking wrapper (matching day1.py settings)
+├── predict.py           # U-Net camouflage segmentation model interface (teammate's model)
+├── predict_person.py    # Plan B YOLOv8n person tracking wrapper (matching predict.py interface)
 │
 ├── eval_clahe.py        # Quantitative benchmark across 12 CAMO test images at different CLAHE clips
 ├── analysis_clahe.py    # Statistical analysis of eval_results.csv (improved, worse, median/mean changes)
 ├── make_evidence.py     # Generates qualitative evaluation strips and pipeline results
 │
-├── test_enhance.py      # Pytest unit tests for enhance() and CLAHE logic
-├── test_stream.py       # Pytest unit tests for FrameSource (video, folder, broken source)
-├── test_heatmap.py      # Pytest unit tests for overlay_heatmap() and single-pass predict_with_prob()
-├── test_yolo.py         # Pytest unit tests for YOLOv8n wrapper and tracking
+├── test_preprocess.py   # Pytest: output shape (240, 320, 3), uint8, unchanged on CLAHE off
+├── test_stream.py       # Pytest: folder reading, video writing, fast dead URL (<1s), missing file
+├── test_pipeline.py     # Pytest: folder stream acquisition & mock predict_fn pipeline integration
+├── test_heatmap.py      # Pytest: colormap blending, JET color dominance, and single-pass parity
+├── test_yolo.py         # Pytest: YOLOv8n model loading, output shape, and confidence range
+├── test_enhance.py      # Pytest: legacy enhance() verification
 │
-├── requirements.txt     # Pinned Python package dependencies
+├── requirements.txt     # Pinned Python package dependencies (including lapx)
+├── pytest.ini           # Pytest configuration ignoring external folders
 ├── .gitignore           # Ignores virtual environments, temporary results, weights, and videos
 │
 ├── test_images/         # 12 CAMO evaluation images
@@ -36,7 +41,8 @@ miniproject aiml/
 │
 ├── eval_results.csv     # Raw per-image IoU, Precision, Recall metrics across CLAHE clip limits
 ├── clahe_analysis.md    # Formatted statistical summary of CLAHE evaluation
-└── run_summary.csv      # Log of completed benchmark runs with latency, FPS, and hardware specs
+├── run_summary.csv      # Log of completed benchmark runs with latency, FPS, and hardware specs
+└── results_log.csv      # Snapshot metadata log recorded on pressing 'S'
 ```
 
 > **IMPORTANT NOTE ON MODEL WEIGHTS:**  
