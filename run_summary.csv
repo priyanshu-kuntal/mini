@@ -1,0 +1,17 @@
+timestamp,source,source_type,model,heatmap,benchmarked_frames,avg_latency_ms,processing_fps,capture_fps,dropped_pct
+2026-11-20 13:16:57,test.mp4,offline,unet,off,140,62.0,16.1,,0.0
+2026-11-20 13:17:32,test.mp4,offline,unet,on,140,63.0,15.9,,0.0
+2026-11-20 13:17:57,test.mp4,offline,yolo,off,140,28.2,35.5,,0.0
+2026-11-24 11:28:20,test_images,offline,camouflage,off,0,0.0,0.0,,0.0
+2026-11-24 11:28:59,test.mp4,offline,camouflage,off,140,58.1,17.2,,0.0
+2026-11-24 11:29:30,test.mp4,offline,camouflage,on,140,57.5,17.4,,0.0
+2026-11-24 11:32:23,test_images,offline,camouflage,off,0,0.0,0.0,,0.0
+2026-11-24 11:33:34,0,live,camouflage,off,111,52.0,19.2,18.1,0.0
+2026-11-24 11:36:57,http://<phone-ip>:8080/video,live,camouflage,off,0,0.0,0.0,0.0,100.0
+2026-11-24 13:19:04,http://172.16.189.20.8080:8080/video,live,camouflage,off,0,0.0,0.0,0.0,100.0
+2026-11-24 13:21:22,http://172.16.189.20:8080/video,live,camouflage,off,894,59.6,16.8,14.7,0.0
+2026-11-24 13:43:31,test_images,offline,camouflage,off,0,0.0,0.0,,0.0
+2026-11-24 13:44:03,test.mp4,offline,camouflage,off,140,21.2,47.2,,0.0
+2026-11-24 13:47:26,http://172.16.189.20:8080/video,live,camouflage,off,3097,16.4,60.9,27.2,0.0
+2026-11-24 13:48:25,http://172.16.189.20:8080/video,live,camouflage,off,1229,17.2,58.1,14.6,0.0
+2026-11-24 14:10:45,http://172.16.189.20:8080/video,live,camouflage,off,0,0.0,0.0,0.0,100.0

@@ -1,0 +1,14 @@
+timestamp,source,clahe,frame_no,is_inference,latency_ms,confidence,file
+20261124_113331,0,camouflage,False,49.0,20.4,0.957,results/20261124_113331_camouflage.jpg
+20261124_113332,0,camouflage,False,50.6,19.8,0.958,results/20261124_113332_camouflage.jpg
+20261124_113332,0,camouflage,False,47.6,21.0,0.962,results/20261124_113332_camouflage.jpg
+20261124_132047,http://172.16.189.20:8080/video,camouflage,False,76.7,13.0,0.868,results/20261124_132047_camouflage.jpg
+20261124_132048,http://172.16.189.20:8080/video,camouflage,False,70.9,14.1,0.875,results/20261124_132048_camouflage.jpg
+20261124_132103,http://172.16.189.20:8080/video,camouflage,False,66.8,15.0,0.831,results/20261124_132103_camouflage.jpg
+20261124_132106,http://172.16.189.20:8080/video,camouflage,False,60.3,16.6,0.874,results/20261124_132106_camouflage.jpg
+20261124_132120,http://172.16.189.20:8080/video,camouflage,False,58.4,17.1,0.473,results/20261124_132120_camouflage.jpg
+20261124_134555,http://172.16.189.20:8080/video,camouflage,False,16.0,62.4,0.883,results/20261124_134555_camouflage.jpg
+20261124_134605,http://172.16.189.20:8080/video,camouflage,False,16.3,61.4,0.937,results/20261124_134605_camouflage.jpg
+20261124_134613,http://172.16.189.20:8080/video,camouflage,False,16.5,60.7,0.728,results/20261124_134613_camouflage.jpg
+20261124_134620,http://172.16.189.20:8080/video,camouflage,False,16.6,60.2,0.973,results/20261124_134620_camouflage.jpg
+20261124_141127,http://172.16.189.20:8080/video,camouflage,False,19.5,51.3,0.932,results/20261124_141127_camouflage.jpg

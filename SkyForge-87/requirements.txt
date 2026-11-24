@@ -1,0 +1,13 @@
+# ==============================================================================
+# Team SkyForge-87 | AI-Assisted ESP32 Tiny Drone
+# Computer Vision Pipeline Requirements
+# ==============================================================================
+
+# Core Computer Vision & Numerical Computing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# AI / Deep Learning Inference (Used by Teammate for YOLOv8n)
+ultralytics>=8.0.0
+Pillow>=10.0.0
+

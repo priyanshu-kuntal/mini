@@ -1,0 +1,45 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+.idea/
+
+# Cloned reference repos
+Mini-Project/
+aiml/
+
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Model Weights (must be obtained separately from the team)
+*.pth
+*.pt
+*.zip
+
+# Video recordings & test media
+*.mp4
+*.avi
+*.mkv
+
+# Temporary runtime output folders
+results/
+frames_raw/
+frames_processed/
+
+# Local configurations with sensitive credentials (Wi-Fi passwords, ESP32 IPs)
+*wifi*.json
+*secret*
+*.env
+config_local.py
+
+# Keep evaluation and evidence directories tracked
+!evidence/
+!evidence/**
+!test_images/
+!test_images/**
+!test_masks/
+!test_masks/**
